@@ -1,7 +1,213 @@
 {
-  "generatedAt": "2026-12-13T20:04:01.576Z",
+  "generatedAt": "2026-12-20T10:56:47.364Z",
   "note": "All code candidates the Code-Radar robot found (transparency/debug log). The publishable subset is written to autoCodes.json and shown live in the app.",
   "candidates": [
+    {
+      "id": "cand-richie-tobi-inr1saa",
+      "code": "INR1SAA",
+      "brand": "Ryzon",
+      "brandId": "ryzon",
+      "shopUrl": "https://www.insta360.com/sal/ace-pro-2?utm_source=AffiliateCenter&utm_medium=copylink&utm_term=INR1SAA",
+      "source": "Richie & Tobi",
+      "sourceType": "youtube",
+      "episode": "Der Fall Michel Heßmann | Wie gerecht ist das Anti-Doping-System?",
+      "date": "2026-12-20",
+      "url": "https://youtu.be/zQgBV0ZPJyA",
+      "snippet": "=AffiliateCenter&utm_medium=copylink&utm_term=INR1SAA Unser Affiliate-Code: INR1SAA ⛑️🔒 @ABUS_cycling ⛑️🔒 Unsere Helme und Fahrradschlösser https",
+      "status": "pending"
+    },
+    {
+      "id": "cand-pace-der-ausdauerpodcast-pace",
+      "code": "PACE",
+      "brand": "PILLAR Performance",
+      "brandId": "pillar",
+      "percent": 15,
+      "source": "PACE - der Ausdauerpodcast",
+      "sourceType": "podcast",
+      "episode": "Kalorien-Defizit: Warum es eine unterschätzte Gefahr ist + Der ERSTE IRONMAN | Abenteuer Langdistanz mit Maren Meyer | #216",
+      "date": "2026-12-18",
+      "url": "https://podcasters.spotify.com/pod/show/marvin-neumann7/episodes/Kalorien-Defizit-Warum-es-eine-unterschtzte-Gefahr-ist--Der-ERSTE-IRONMAN--Abenteuer-Langdistanz-mit-Maren-Meyer--216-e3ug56b",
+      "snippet": "Bei PILLAR PERFORMANCE auf die NEUEN Energy Gel 30 15% sparen mit dem Code: PACE⁠ 💪 ⁠⁠⁠feels.like | 10% Rabatt auf alles mit dem Code: PACE ⁠⁠",
+      "status": "pending"
+    },
+    {
+      "id": "cand-lanterne-rouge-cycling-podcast-lrcp15",
+      "code": "LRCP15",
+      "brand": "Maurten",
+      "brandId": "maurten",
+      "percent": 15,
+      "shopUrl": "https://join.cc/campaigns/lanternerouge",
+      "source": "Lanterne Rouge Cycling Podcast",
+      "sourceType": "podcast",
+      "episode": "The 2027 LRCP fantasy draft: Patrick vs Benji",
+      "date": "2026-12-18",
+      "url": "https://shows.acast.com/lanterne-rouge-cycling-podcast/episodes/fantasy-draft",
+      "snippet": "the fastest riders in the peloton. Get 15% off your first order with code LRCP15 👉 https://www.maurten.com ☕ Become an LRCP Ko-fi member and joi",
+      "status": "pending"
+    },
+    {
+      "id": "cand-that-triathlon-show-tts",
+      "code": "TTS",
+      "source": "That Triathlon Show",
+      "sourceType": "podcast",
+      "episode": "How to Use W' and W' Balance to Set Your Interval Intensity | Alex Welburn, Cycling Coach and Sport Scientist",
+      "date": "2026-12-17",
+      "url": "https://scientifictriathlon.com/tts728/",
+      "snippet": "gradients, real visuals, and real feel! Head to rouvy.com and use the code TTS to get your first month free on top of a 7-day free trial. Effor",
+      "status": "pending"
+    },
+    {
+      "id": "cand-that-triathlon-show-tts15",
+      "code": "TTS15",
+      "percent": 15,
+      "source": "That Triathlon Show",
+      "sourceType": "podcast",
+      "episode": "How to Use W' and W' Balance to Set Your Interval Intensity | Alex Welburn, Cycling Coach and Sport Scientist",
+      "date": "2026-12-17",
+      "url": "https://scientifictriathlon.com/tts728/",
+      "snippet": "gles ruin another swim. Go to shop.effortlessswimming.com and use the code TTS15 to get 15% off your goggles, and get a free two-month Effortless",
+      "status": "pending"
+    },
+    {
+      "id": "cand-the-nero-show-nero",
+      "code": "NERO",
+      "percent": 15,
+      "shopUrl": "https://saily.com/nero",
+      "source": "The NERO Show",
+      "sourceType": "podcast",
+      "episode": "The Fastest Aero Wheels Aren't What You'd Expect | NERO Show",
+      "date": "2026-12-17",
+      "url": "https://shows.acast.com/the-nero-show-1/episodes/the-fastest-aero-wheels-arent-what-youd-expect-nero-show",
+      "snippet": "ent ⁨@Thextricyclist⁩ 📱 Download SAILY in your app store and use our code NERO at checkout to get an exclusive 15% off your first purchase! For",
+      "status": "pending"
+    },
+    {
+      "id": "cand-the-roadman-cycling-podcast-roadman",
+      "code": "ROADMAN",
+      "shopUrl": "https://eightsleep.com/roadman⁠",
+      "source": "The Roadman Cycling Podcast",
+      "sourceType": "podcast",
+      "episode": "Professional Cycling Is About to Change Forever With Mikel Delagrange",
+      "date": "2026-12-16",
+      "url": "https://podcasters.spotify.com/pod/show/roadman-cycling-podcast/episodes/Professional-Cycling-Is-About-to-Change-Forever-With-Mikel-Delagrange-e3u15t3",
+      "snippet": "overing properly between sessions. For me, that starts with sleep.Use code ROADMAN at ⁠https://eightsleep.com/roadman⁠ for up to £400 off the Pod a",
+      "status": "pending"
+    },
+    {
+      "id": "cand-mission-triathlon-mtprabatt",
+      "code": "MTPRABATT",
+      "shopUrl": "https://racing-team.me",
+      "source": "Mission Triathlon",
+      "sourceType": "podcast",
+      "episode": "Ein Slushy für den Leistungsschub? - MTP Folge 224",
+      "date": "2026-12-15",
+      "url": "https://mission-triathlon.de",
+      "snippet": "👉 https://racing-team.me Den ersten Monat gratis bekommst Du mit dem Code: MTPRABATT Gratis Angebote (und weitere wichtige Links) gibts HIER",
+      "status": "pending"
+    },
+    {
+      "id": "cand-enjoyyourbike-enjoy15",
+      "code": "ENJOY15",
+      "percent": 15,
+      "source": "ENJOYYOURBIKE",
+      "sourceType": "podcast",
+      "episode": "209: Unsere letzte Folge.",
+      "date": "2026-12-15",
+      "url": "https://enjoyyourbike.podigee.io/210-209-unsere-letzte-folge",
+      "snippet": "nd hinter der Kamera! ## Verschenke Schlafbekleidung von Dagsmejan ## CODE: ENJOY15 Werbung: Besuche dagsmejan.com und profitiere von 15 % Rabatt a",
+      "status": "pending"
+    },
+    {
+      "id": "cand-some-work-all-play-swap",
+      "code": "SWAP",
+      "brand": "Wahoo",
+      "brandId": "wahoo",
+      "source": "Some Work All Play",
+      "sourceType": "podcast",
+      "episode": "341. 8 Ways To Level Up, Stress Theories of Training, Intensity and Aging Phenotypes, and Side Stitches!",
+      "date": "2026-12-15",
+      "url": "https://podcasters.spotify.com/pod/show/someworkallplay/episodes/341--8-Ways-To-Level-Up--Stress-Theories-of-Training--Intensity-and-Aging-Phenotypes--and-Side-Stitches-e3u9ptl",
+      "snippet": "Wahoo: www.wahoofitness.com/devices/running/treadmills/kickr-run-buy (code “SWAP”) For training plans, weekly bonus podcasts, heart rate zones,",
+      "status": "pending"
+    },
+    {
+      "id": "cand-klartext-triathlon-klartext15",
+      "code": "KLARTEXT15",
+      "brand": "feels.like",
+      "brandId": "feelslike",
+      "shopUrl": "https://feelslike.sport/",
+      "source": "Klartext Triathlon",
+      "sourceType": "podcast",
+      "episode": "6 Langdistanzen in einem Jahr- das unglaubliche Pensum des Julian Becker",
+      "date": "2026-12-14",
+      "url": "https://redcircle.com/shows/baa4ab11-3bd2-4e04-97d6-dfce70f2c37b/episodes/127ef467-1090-450c-8309-bdc3bd9bc7a4",
+      "snippet": "m/drinknomio/\" rel=\"nofollow\">www.instagram.com/drinknomio/</a></p><p>RABATTCODE: KLARTEXT15</p><p><strong>feels.like</strong></p><p><a href=\"https://",
+      "status": "pending"
+    },
+    {
+      "id": "cand-klartext-triathlon-klartext10",
+      "code": "KLARTEXT10",
+      "brand": "feels.like",
+      "brandId": "feelslike",
+      "shopUrl": "https://schneider-piecha.de/",
+      "source": "Klartext Triathlon",
+      "sourceType": "podcast",
+      "episode": "6 Langdistanzen in einem Jahr- das unglaubliche Pensum des Julian Becker",
+      "date": "2026-12-14",
+      "url": "https://redcircle.com/shows/baa4ab11-3bd2-4e04-97d6-dfce70f2c37b/episodes/127ef467-1090-450c-8309-bdc3bd9bc7a4",
+      "snippet": "athletes. (@feelslike.sport) • Instagram-Fotos und -Videos</a></p><p>RABATTCODE: KLARTEXT10</p><p><strong>Schneider und Piecha</strong></p><p><a href",
+      "status": "pending"
+    },
+    {
+      "id": "cand-radio-rtw-rtw26",
+      "code": "RTW26",
+      "percent": 10,
+      "source": "Radio RTW",
+      "sourceType": "podcast",
+      "episode": "Karius & Baktus",
+      "date": "2026-12-14",
+      "url": "https://radio-rtw.blogs.audiorella.com/93-new-episode",
+      "snippet": "W Hörer:in bekommst du 10% Rabatt auf deine Police! Nutze einfach den Code RTW26 Werbepartner der heutigen Folge ist SKS Germany Mit unserem Raba",
+      "status": "pending"
+    },
+    {
+      "id": "cand-radio-rtw-rtw15",
+      "code": "RTW15",
+      "percent": 15,
+      "source": "Radio RTW",
+      "sourceType": "podcast",
+      "episode": "Karius & Baktus",
+      "date": "2026-12-14",
+      "url": "https://radio-rtw.blogs.audiorella.com/93-new-episode",
+      "snippet": "ode RTW26 Werbepartner der heutigen Folge ist SKS Germany Mit unserem Rabattcode RTW15 spart ihr 15% im SKS Online Shop . Es gelten die folgenden",
+      "status": "pending"
+    },
+    {
+      "id": "cand-the-triathlon-hour-tth15",
+      "code": "TTH15",
+      "brand": "Precision Fuel",
+      "brandId": "precision",
+      "percent": 15,
+      "source": "The Triathlon Hour",
+      "sourceType": "podcast",
+      "episode": "Ironman Coaches vs Influencers War + T100 Grand Final Breakdown",
+      "date": "2026-12-14",
+      "url": "Buzzsprout-20268520",
+      "snippet": "Triathlon Hour Podcastpatreon.com Precision Fuel & Hydration: Use the code TTH15 to get 15% off your first order with Precision at their website.",
+      "status": "pending"
+    },
+    {
+      "id": "cand-the-triathlon-hour-tth",
+      "code": "TTH",
+      "percent": 20,
+      "source": "The Triathlon Hour",
+      "sourceType": "podcast",
+      "episode": "Ironman Coaches vs Influencers War + T100 Grand Final Breakdown",
+      "date": "2026-12-14",
+      "url": "Buzzsprout-20268520",
+      "snippet": "asing - it helps support the podcast. Lever Movement: Use the massive discount code TTH for 20% off your Lever system, just google \"Lever Movem",
+      "status": "pending"
+    },
     {
       "id": "cand-marathon-training-academy-rn2025",
       "code": "RN2025",
@@ -12,20 +218,6 @@
       "date": "2026-12-13",
       "url": "https://www.marathontrainingacademy.com/lets-all-go-sweat-jetting?utm_source=rss&utm_medium=rss&utm_campaign=lets-all-go-sweat-jetting",
       "snippet": "xtras are not extra! Use our link to save 10% on your stay or use the code RN2025 Doug Mayer grew up in the US, cross country skiing in New Hampsh",
-      "status": "pending"
-    },
-    {
-      "id": "cand-richie-tobi-inr1saa",
-      "code": "INR1SAA",
-      "brand": "Orca",
-      "brandId": "orca",
-      "shopUrl": "https://www.insta360.com/sal/ace-pro-2?utm_source=AffiliateCenter&utm_medium=copylink&utm_term=INR1SAA",
-      "source": "Richie & Tobi",
-      "sourceType": "youtube",
-      "episode": "Wir retten unser Orbea Orca und versteigern es für den guten Zweck",
-      "date": "2026-12-13",
-      "url": "https://youtu.be/Mu991at_Mqk",
-      "snippet": "=AffiliateCenter&utm_medium=copylink&utm_term=INR1SAA Unser Affiliate-Code: INR1SAA ⛑️🔒 @ABUS_cycling ⛑️🔒 Unsere Helme und Fahrradschlösser https",
       "status": "pending"
     },
     {
@@ -40,20 +232,6 @@
       "date": "2026-12-11",
       "url": "https://podcasters.spotify.com/pod/show/marvin-neumann7/episodes/BIG-NEWS--Torben-wird-Profi-Trainer---Tipps-frs-IRONMAN-Training--Vision-Weltspitze-mit-Jonas-Hoffmann--215-e3u0384",
       "snippet": "en mit dem Code: PACE10 // Auf die PACE-Kollektion 15% sparen mit dem Code: PACE-KOLLEKTION-15⁠ 🍯 ⁠Bei PILLAR PERFORMANCE auf die NEUEN Energy Gel 30 15% spa",
-      "status": "pending"
-    },
-    {
-      "id": "cand-pace-der-ausdauerpodcast-pace",
-      "code": "PACE",
-      "brand": "PILLAR Performance",
-      "brandId": "pillar",
-      "percent": 15,
-      "source": "PACE - der Ausdauerpodcast",
-      "sourceType": "podcast",
-      "episode": "BIG NEWS! Torben wird Profi-Trainer! + Tipps fürs IRONMAN-Training | Vision Weltspitze mit Jonas Hoffmann | #215",
-      "date": "2026-12-11",
-      "url": "https://podcasters.spotify.com/pod/show/marvin-neumann7/episodes/BIG-NEWS--Torben-wird-Profi-Trainer---Tipps-frs-IRONMAN-Training--Vision-Weltspitze-mit-Jonas-Hoffmann--215-e3u0384",
-      "snippet": "Bei PILLAR PERFORMANCE auf die NEUEN Energy Gel 30 15% sparen mit dem Code: PACE 🛏️ ⁠⁠⁠⁠⁠Eight Sleep: Hol dir bis zu 400€ Rabatt auf den Pod 6",
       "status": "pending"
     },
     {
@@ -72,21 +250,6 @@
       "status": "pending"
     },
     {
-      "id": "cand-lanterne-rouge-cycling-podcast-lrcp15",
-      "code": "LRCP15",
-      "brand": "Maurten",
-      "brandId": "maurten",
-      "percent": 15,
-      "shopUrl": "https://join.cc/campaigns/lanternerouge",
-      "source": "Lanterne Rouge Cycling Podcast",
-      "sourceType": "podcast",
-      "episode": "Lidl - Trek 2027 preview",
-      "date": "2026-12-11",
-      "url": "https://shows.acast.com/lanterne-rouge-cycling-podcast/episodes/lidl-trek-2027-preview",
-      "snippet": "the fastest riders in the peloton. Get 15% off your first order with code LRCP15 👉 https://www.maurten.com ☕ Become an LRCP Ko-fi member and joi",
-      "status": "pending"
-    },
-    {
       "id": "cand-der-besenwagen-besenwagen",
       "code": "BESENWAGEN",
       "brand": "Nike",
@@ -98,29 +261,6 @@
       "date": "2026-12-10",
       "url": "https://www.besenwagen.com/457-derletzteoesi",
       "snippet": "DEALS spart ihr jetzt gestaffelt nach Einkaufswert – und mit unserem Code BESENWAGEN bekommt ihr weiterhin 5 % Extra-Rabatt zusätzlich on top: Ab 50",
-      "status": "pending"
-    },
-    {
-      "id": "cand-that-triathlon-show-tts",
-      "code": "TTS",
-      "source": "That Triathlon Show",
-      "sourceType": "podcast",
-      "episode": "90 vs 120 vs 150g Carbs per Hour, HIIT Blocks, Easy Run Pace and Readiness Scores | Research Roundup",
-      "date": "2026-12-10",
-      "url": "https://scientifictriathlon.com/tts727/",
-      "snippet": "gradients, real visuals, and real feel! Head to rouvy.com and use the code TTS to get your first month free on top of a 7-day free trial. Effor",
-      "status": "pending"
-    },
-    {
-      "id": "cand-that-triathlon-show-tts15",
-      "code": "TTS15",
-      "percent": 15,
-      "source": "That Triathlon Show",
-      "sourceType": "podcast",
-      "episode": "90 vs 120 vs 150g Carbs per Hour, HIIT Blocks, Easy Run Pace and Readiness Scores | Research Roundup",
-      "date": "2026-12-10",
-      "url": "https://scientifictriathlon.com/tts727/",
-      "snippet": "gles ruin another swim. Go to shop.effortlessswimming.com and use the code TTS15 to get 15% off your goggles, and get a free two-month Effortless",
       "status": "pending"
     },
     {
@@ -145,32 +285,6 @@
       "date": "2026-12-10",
       "url": "https://strengthrunning.libsyn.com/your-glutes-are-lazy-and-more-training-lies-with-dr-victoria-sekely-cscs",
       "snippet": "m . Thank you Previnex! Get yourself 15% off your first purchase with code jason15 here . Previnex is a unique supplement company - one that I trus",
-      "status": "pending"
-    },
-    {
-      "id": "cand-the-triathlon-hour-tth15",
-      "code": "TTH15",
-      "brand": "Precision Fuel",
-      "brandId": "precision",
-      "percent": 15,
-      "source": "The Triathlon Hour",
-      "sourceType": "podcast",
-      "episode": "MOST INSANE IRONMAN WEEKEND OF 2026",
-      "date": "2026-12-09",
-      "url": "Buzzsprout-20246094",
-      "snippet": "hare_creator&utm_content=copyLink Precision Fuel & Hydration: Use the code TTH15 to get 15% off your first order with Precision at their website.",
-      "status": "pending"
-    },
-    {
-      "id": "cand-the-triathlon-hour-tth",
-      "code": "TTH",
-      "percent": 20,
-      "source": "The Triathlon Hour",
-      "sourceType": "podcast",
-      "episode": "MOST INSANE IRONMAN WEEKEND OF 2026",
-      "date": "2026-12-09",
-      "url": "Buzzsprout-20246094",
-      "snippet": "asing - it helps support the podcast. Lever Movement: Use the massive discount code TTH for 20% off your Lever system, just google \"Lever Movem",
       "status": "pending"
     },
     {
@@ -225,18 +339,6 @@
       "status": "pending"
     },
     {
-      "id": "cand-mission-triathlon-mtprabatt",
-      "code": "MTPRABATT",
-      "shopUrl": "https://racing-team.me",
-      "source": "Mission Triathlon",
-      "sourceType": "podcast",
-      "episode": "Zuckerwasser gurgeln für die Bestzeit? - MTP Folge 223",
-      "date": "2026-12-08",
-      "url": "https://mission-triathlon.de",
-      "snippet": "👉 https://racing-team.me Den ersten Monat gratis bekommst Du mit dem Code: MTPRABATT Gratis Angebote (und weitere wichtige Links) gibts HIER",
-      "status": "pending"
-    },
-    {
       "id": "cand-singletrack-singletrack",
       "code": "SINGLETRACK",
       "brand": "Precision Fuel",
@@ -251,34 +353,6 @@
       "status": "pending"
     },
     {
-      "id": "cand-klartext-triathlon-klartext10",
-      "code": "KLARTEXT10",
-      "brand": "feels.like",
-      "brandId": "feelslike",
-      "shopUrl": "https://schneider-piecha.de/",
-      "source": "Klartext Triathlon",
-      "sourceType": "podcast",
-      "episode": "Triathlon-IQ: Jahresrückblick Teil 1",
-      "date": "2026-12-07",
-      "url": "https://redcircle.com/shows/baa4ab11-3bd2-4e04-97d6-dfce70f2c37b/episodes/d70c1876-772e-42b8-a550-8932efd4dd4f",
-      "snippet": "athletes. (@feelslike.sport) • Instagram-Fotos und -Videos</a></p><p>RABATTCODE: KLARTEXT10</p><p><strong>Schneider und Piecha</strong></p><p><a href",
-      "status": "pending"
-    },
-    {
-      "id": "cand-klartext-triathlon-klartext15",
-      "code": "KLARTEXT15",
-      "brand": "feels.like",
-      "brandId": "feelslike",
-      "shopUrl": "https://primewear.co/",
-      "source": "Klartext Triathlon",
-      "sourceType": "podcast",
-      "episode": "Triathlon-IQ: Jahresrückblick Teil 1",
-      "date": "2026-12-07",
-      "url": "https://redcircle.com/shows/baa4ab11-3bd2-4e04-97d6-dfce70f2c37b/episodes/d70c1876-772e-42b8-a550-8932efd4dd4f",
-      "snippet": "m/drinknomio/\" rel=\"nofollow\">www.instagram.com/drinknomio/</a></p><p>RABATTCODE: KLARTEXT15</p><p><strong>Prime Wear</strong></p><p><a href=\"https://",
-      "status": "pending"
-    },
-    {
       "id": "cand-lanterne-rouge-cycling-podcast-indoorheat26",
       "code": "INDOORHEAT26",
       "brand": "CORE",
@@ -290,6 +364,19 @@
       "date": "2026-12-07",
       "url": "https://shows.acast.com/lanterne-rouge-cycling-podcast/episodes/netcompany-ineos-2027-preview",
       "snippet": "et a free 2-pack of CORE Heat Suits with the purchase of CORE 2 using code INDOORHEAT26 👉 https://corebodytemp.com 🚴‍♂️ Want to reach your goals with",
+      "status": "pending"
+    },
+    {
+      "id": "cand-the-roadman-cycling-podcast-cyber2026",
+      "code": "CYBER2026",
+      "percent": 25,
+      "shopUrl": "https://4endurance.com/",
+      "source": "The Roadman Cycling Podcast",
+      "sourceType": "podcast",
+      "episode": "The Biggest Myth About Pedalling Technique (& How To Fix It)",
+      "date": "2026-12-07",
+      "url": "https://podcasters.spotify.com/pod/show/roadman-cycling-podcast/episodes/The-Biggest-Myth-About-Pedalling-Technique--How-To-Fix-It-e3tfm9b",
+      "snippet": "in this podcast is Training Peaks. Head to trainingpeaks.com and use code CYBER2026 to get 25% off TrainingPeaks Premium (Virtual is included), thei",
       "status": "pending"
     },
     {
@@ -318,19 +405,6 @@
       "status": "pending"
     },
     {
-      "id": "cand-the-nero-show-nero",
-      "code": "NERO",
-      "percent": 15,
-      "shopUrl": "https://saily.com/nero",
-      "source": "The NERO Show",
-      "sourceType": "podcast",
-      "episode": "This Mechanic Refuses To Work on SRAM | NERO Show",
-      "date": "2026-12-03",
-      "url": "https://shows.acast.com/the-nero-show-1/episodes/this-mechanic-refuses-to-work-on-sram-nero-show",
-      "snippet": "es 54:20 New Lauf BCR 📱 Download SAILY in your app store and use our code NERO at checkout to get an exclusive 15% off your first purchase! For",
-      "status": "pending"
-    },
-    {
       "id": "cand-marathon-training-academy-mta10",
       "code": "MTA10",
       "percent": 10,
@@ -355,42 +429,6 @@
       "status": "pending"
     },
     {
-      "id": "cand-radio-rtw-rtw26",
-      "code": "RTW26",
-      "percent": 10,
-      "source": "Radio RTW",
-      "sourceType": "podcast",
-      "episode": "Kribbelgruppe",
-      "date": "2026-11-30",
-      "url": "https://radio-rtw.blogs.audiorella.com/91-new-episode",
-      "snippet": "W Hörer:in bekommst du 10% Rabatt auf deine Police! Nutze einfach den Code RTW26 Alle Infos, Rabattcodes und Angebote findet ihr hier: https://li",
-      "status": "pending"
-    },
-    {
-      "id": "cand-laufen-ist-einfach-wknd25",
-      "code": "WKND25",
-      "shopUrl": "https://tidd.ly/3QiOUcP",
-      "source": "Laufen ist einfach",
-      "sourceType": "podcast",
-      "episode": "Als 72-Jährige ins Laufcamp: Mit Irmgard und Carmen . #325",
-      "date": "2026-11-28",
-      "url": "https://podcasters.spotify.com/pod/show/laufenisteinfach/episodes/Als-72-Jhrige-ins-Laufcamp-Mit-Irmgard-und-Carmen---325-e3t4t69",
-      "snippet": "uf alles!) https://feelslike.sport/jan Solestar, meine Einlegesohlen: Code WKND25 https://solestar.com/de/collections/running-insoles Ledlenser Co",
-      "status": "pending"
-    },
-    {
-      "id": "cand-enjoyyourbike-enjoy15",
-      "code": "ENJOY15",
-      "percent": 15,
-      "source": "ENJOYYOURBIKE",
-      "sourceType": "podcast",
-      "episode": "208: Wintersachen & COROS VERTIX 4 Taschenlampe auf 3 Uhr!",
-      "date": "2026-11-27",
-      "url": "https://enjoyyourbike.podigee.io/209-208-wintersachen-coros-vertix-4-taschenlample-auf-3-uhr",
-      "snippet": "en COROS Vertix 4 GPS-Uhr. ## Beste Schlafbekleidung von Dagsmejan ## CODE: ENJOY15 Werbung: Besuche dagsmejan.com und profitiere von 15 % Rabatt a",
-      "status": "pending"
-    },
-    {
       "id": "cand-auslaufen-stimmungsblock-kumyai",
       "code": "STIMMUNGSBLOCK-KUMYAI",
       "validUntil": "2027-02-21",
@@ -403,20 +441,6 @@
       "status": "pending"
     },
     {
-      "id": "cand-der-besenwagen-immune10bw",
-      "code": "IMMUNE10BW",
-      "brand": "MNSTRY",
-      "brandId": "mnstry",
-      "percent": 10,
-      "source": "Der Besenwagen",
-      "sourceType": "podcast",
-      "episode": "Geld im Reifen (mit Max Kanter)",
-      "date": "2026-11-26",
-      "url": "https://www.besenwagen.com/454-maxkanter",
-      "snippet": "16. November 10 % Rabatt auf das IMMUNE BUNDLE bei MNSTRY . 🎟️ Euer Rabattcode: IMMUNE10BW Schaut am besten heute noch auf mnstry.com vorbei und sch",
-      "status": "pending"
-    },
-    {
       "id": "cand-the-strength-running-podcast-strengthrun10",
       "code": "STRENGTHRUN10",
       "percent": 10,
@@ -426,31 +450,6 @@
       "date": "2026-11-26",
       "url": "https://strengthrunning.libsyn.com/how-to-plan-off-season-mileage-and-workouts-what-low-hr-means-more-qa",
       "snippet": "arned how important (and rare) this simple movement is. Save 10% with code STRENGTHRUN10 at checkout at moboboard.com .",
-      "status": "pending"
-    },
-    {
-      "id": "cand-the-strength-running-podcast-jason",
-      "code": "JASON",
-      "source": "The Strength Running Podcast",
-      "sourceType": "podcast",
-      "episode": "Weird & Esoteric Marathon Strategies with 2:27 Marathoner Alex Predhome",
-      "date": "2026-11-19",
-      "url": "https://strengthrunning.libsyn.com/weird-esoteric-marathon-strategies-with-227-marathoner-alex-predhome",
-      "snippet": "elected and recommend. Some of them are even past podcast guests! Use code JASON at checkout and you'll get $19 off your first month with any run",
-      "status": "pending"
-    },
-    {
-      "id": "cand-einer-rennt-einer-hinterher-schmidti7x",
-      "code": "SCHMIDTI7X",
-      "percent": 50,
-      "validUntil": "2026-12-14",
-      "shopUrl": "https://ryzon.net/collections/running?utm_medium=podcast&utm_source=podcast&utm_term=",
-      "source": "Einer rennt, einer hinterher",
-      "sourceType": "podcast",
-      "episode": "#178 DJ Tujamo: Weltstar ohne Lampenfieber – und dann kommt der Hermannslauf!",
-      "date": "2026-11-16",
-      "url": "https://podcasters.spotify.com/pod/show/1rennt1hinterher/episodes/178-DJ-Tujamo-Weltstar-ohne-Lampenfieber--und-dann-kommt-der-Hermannslauf-e3sgths",
-      "snippet": "bis 30. November: Bis zu 50 % Rabatt auf fast alle Produkte! Mit dem Code SCHMIDTI7X gibt’s ab 100 € Einkaufswert ein Paar Socken gratis. Der Code is",
       "status": "pending"
     },
     {
